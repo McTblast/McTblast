@@ -1,9 +1,21 @@
-# 👋 Hi, I’m Trevor — Cloud / DevOps Engineer ☁️🚀
+Hi, I'm Trevor 👋
 
-Welcome to my GitHub profile.
+Operations & Automation Specialist |
+Airtable CRM Developer |
+Cloud & DevOps Support
 
-I’m a **Cloud / DevOps Engineer** with a background in **aviation operations**, where reliability, safety, precision, and uptime are critical. I’m transitioning that operational mindset into cloud engineering — building **scalable, automated, and resilient infrastructure**.
+I help businesses streamline operations through workflow automation, Airtable CRM systems, cloud support, and process improvement.
 
+With over 11 years of experience in operations and administration, I combine business knowledge with technology to build practical solutions that improve efficiency, reduce manual work, and support business growth.
+
+My work includes:
+
+• Airtable CRM Development
+• Workflow Automation
+• Business Process Improvement
+• Cloud & DevOps Support
+• Website Deployment
+• Administrative Operations
 ---
 
 ## ✈️ From Aviation to Cloud
@@ -33,20 +45,19 @@ DevOps gave me the tools to apply those principles in tech.
 
 ---
 
-## 📂 Featured Projects
-This profile contains hands-on projects focused on real-world DevOps scenarios, including:
-- Cloud infrastructure provisioning on AWS
-- Containerized applications using Docker
-- CI/CD pipelines for automated builds and deployments
-- Infrastructure automation with Terraform
+## Featured Projects
 
-Each repository includes a README explaining:
-- The problem solved
-- Tools used
-- Architecture overview
-- Key learnings
+### 🌐 POGUNS Global Solutions Website
+Corporate website development, GitHub deployment, DNS setup, SSL configuration and contact form integration.
 
----
+### 📊 Airtable CRM System
+Customer relationship management system with lead tracking, dashboards, reporting and workflow automation.
+
+### ⚙ Business Process Automation
+Automated workflows using Airtable, Zapier, Make.com and APIs to reduce manual work.
+
+### 📋 Airtable Project Tracker
+Centralized project management workspace for task tracking, reporting and collaboration.---
 
 ## 🎓 Education
 - **Cloud / DevOps Engineering** — *Digital Witch*
@@ -63,13 +74,18 @@ I’m eager to learn, contribute, and grow within cloud-focused teams.
 
 ---
 
-## 🤝 Let’s Connect
-- 💼 LinkedIn: *(add your LinkedIn link here)*
-- 📧 Email: *(optional — or leave out if you prefer)*
+## Let's Connect
 
-Thank you for stopping by.  
-Feel free to explore my projects, leave feedback, or connect — I’m always open to learning and collaboration.
+📧 Email:
+trevor.omoijuanfo@gmail.com
 
----
+💼 LinkedIn:
+linkedin.com/in/trevoromoijuanfo
+
+🌐 Portfolio:
+https://mctblast.github.io/trevor-omo-portfolio
+
+🐙 GitHub:
+https://github.com/McTblast---
 
 ⭐ *If you find any of my projects useful, feel free to star the repo.*
